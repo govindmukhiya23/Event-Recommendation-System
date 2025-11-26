@@ -1,0 +1,13 @@
+# Core Requirements for Event Recommendation System
+pandas>=1.3.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+
+# Optional: For Jupyter Notebook
+jupyter>=1.0.0
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Optional: For Advanced Embeddings-Based Similarity
+# Uncomment the line below if you want to use sentence transformers
+# sentence-transformers>=2.0.0
