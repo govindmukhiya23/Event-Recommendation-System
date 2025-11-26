@@ -452,6 +452,8 @@ Contributions are welcome! Here are some ideas:
 
 This project is created for **educational purposes** to demonstrate recommendation system concepts.
 
+**Made by:** M Govind Mukhiya
+
 ---
 
 ## 🌟 Acknowledgments
